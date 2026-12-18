@@ -3,3 +3,13 @@
 for (let i = 0; i < 1; i++) {
     console.log("This is Task Two!");
   };
+
+  //LISTA DE NUMEROS DEL 1 AL 105 CON 3/FIZZ
+
+for (let i = 1; i <= 105; i++){
+  if (i % 3 === 0){
+    console.log("Fizz");
+  } else{
+     console.log(i)
+    }
+  }

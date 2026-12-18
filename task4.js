@@ -3,3 +3,25 @@
 for (let i = 0; i < 1; i++) {
     console.log("This is Task Four!");
   };
+
+  //LISTA DE NUMEROS DEL 1 AL 105 CON 3/FIZZ 5/BUZZ 7/WOOF 3Y5Y7 FIZZBUZZWOOF
+
+for (let i = 1; i <= 105; i++) {
+  if (i % 3 === 0 && i % 5 === 0 && i % 7 === 0) {
+    console.log("FIZZBUZZWOOF");
+  } else if (i % 3 === 0 && i % 5 === 0) {
+    console.log("FIZZBUZZ");
+  } else if (i % 3 === 0 && i % 7 === 0) {
+    console.log("FIZZWOOF");
+  } else if (i % 5 === 0 && i % 7 === 0) {
+    console.log("BUZZWOOF");
+  } else if (i % 3 === 0) {
+    console.log("FIZZ");
+  } else if (i % 5 === 0) {
+    console.log("BUZZ");
+  } else if (i % 7 === 0) {
+    console.log("WOOF");
+  } else {
+    console.log(i);
+  }
+}
